@@ -1,20 +1,20 @@
 ### [Sherlock Wiki](https://github.com/DCS-Sherlock/Sherlock/wiki)
 
 * [Building Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Building-Sherlock)
-* Running Sherlock locally
-* Running Sherlock on a server
-  * Databases
-  * Rebranding
-  * Updating the help centre
-  * Updating the terms/privacy policy
-* User guide
-* Developing a Sherlock module
-  * Setting up the environment
-  * Module structure
-    * Pre-processing
-    * Detection
-    * Post-processing
-* Continuing development on Sherlock
-  * API
-  * Engine
-  * Web module
+* [Running Sherlock locally](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Client)
+* [Running Sherlock on a server](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server)
+  * [Databases](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Databases)
+  * [Rebranding](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Rebranding)
+  * [Updating the help centre](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Help-Centre)
+  * [Updating the terms/privacy policy](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Updating-Terms-&-Privicy-Policy)
+* [User guide](https://github.com/DCS-Sherlock/Sherlock/wiki/User-Guide)
+* [Developing a Sherlock module](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module)
+  * [Setting up the environment](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Setup)
+  * [Module structure](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure)
+    * [Pre-processing](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure-Pre-Processing)
+    * [Detection](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure-Detection)
+    * [Post-processing](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure-Post-Processing)
+* [Continuing development on Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development)
+  * [API](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development-API)
+  * [Engine](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development-Engine)
+  * [Web module](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development-Web-Module)

@@ -1,4 +1,4 @@
-### Sherlock Wiki
+### [Sherlock Wiki](https://github.com/DCS-Sherlock/Sherlock/wiki)
 
 * Building Sherlock
 * Running Sherlock locally

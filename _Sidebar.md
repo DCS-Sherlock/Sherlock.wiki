@@ -8,7 +8,7 @@
   * [Updating the help centre](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Help-Centre)
   * [Updating the terms/privacy policy](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Updating-Terms-&-Privicy-Policy)
 * [User guide](https://github.com/DCS-Sherlock/Sherlock/wiki/User-Guide)
-* [Sherlock add-on modules](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Add&mdash;on-Modules)
+* [Sherlock add-on modules](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Add‐on-Modules)
   * [Module structure](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure)
     * [Pre-processing](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure-Pre-Processing)
     * [Detection](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure-Detection)

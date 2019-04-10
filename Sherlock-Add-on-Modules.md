@@ -1,1 +1,0 @@
-Sherlock offers a comprehensive API for developing add-on modules. These 

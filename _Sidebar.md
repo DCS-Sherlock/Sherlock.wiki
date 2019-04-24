@@ -18,4 +18,4 @@
   * [API](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development-API)
   * [Engine](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development-Engine)
   * [Web module](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development-Web-Module)
-* [Known issues and fixes](https://github.com/DCS-Sherlock/Sherlock/wiki/Potential-Issues-with-Gradle-and-known-solutions.)
+* [Common Issues](https://github.com/DCS-Sherlock/Sherlock/wiki/Solutions-to-Common-Sherlock-Issues)

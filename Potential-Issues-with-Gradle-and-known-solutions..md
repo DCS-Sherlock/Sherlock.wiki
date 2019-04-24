@@ -10,11 +10,8 @@ Now run gradlew as instructed and it should correctly find the JDK for compilati
 Sometimes the gradle build or bootRun commands will result in a spring exception printed to the terminal. Generally this can be easily fixed by one of two things.
 
 1) Delete the Sherlock database files, in windows these can be found in 
-
 `AppData\\Roaming\\Sherlock`
-
 All files in this folder will be regenerated upon a successful build, however removing these files will result in the loss of cross session data.
 
 2) Delete the build folder, gradle sometimes does not remove files from it's temporary folders correctly on a rebuild. Regenerating this folder will take some time however it often solves compile issues and results in no data loss.
-
 The build folder should be in the same directory as the gradle script.

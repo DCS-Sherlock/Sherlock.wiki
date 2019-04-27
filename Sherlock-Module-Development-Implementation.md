@@ -30,7 +30,9 @@ public class YourModule {
 The pre-initialisation phase is the first phase of preparing the modules. It should be used to register the components that the initialisation phase depends on. The three calls to SherlockRegistry which should be executed in the pre-initialisation phase are:
 ```java
 SherlockRegistry.registerLanguage(String name, Class<? extends Lexer> lexer)
+
 SherlockRegistry.registerDetectionType(DetectionType detectionType)
+
 SherlockRegistry.registerAdvancedPreProcessorGroup(Class<? extends IAdvancedPreProcessorGroup> preProcessorGroup)
 ```
 
@@ -38,8 +40,11 @@ SherlockRegistry.registerAdvancedPreProcessorGroup(Class<? extends IAdvancedPreP
 The initialisation phase registers the remaining components to the Sherlock engine. The four calls to SherlockRegistry which should be executed in the initialisation phase are:
 ```java
 SherlockRegistry.registerAdvancedPreProcessorImplementation(String groupClassPath, Class<? extends IAdvancedPreProcessor> preProcessor)
+
 SherlockRegistry.registerDetector(Class<? extends IDetector> detector)
+
 SherlockRegistry.registerGeneralPreProcessor(Class<? extends IGeneralPreProcessor> preProcessor)
+
 SherlockRegistry.registerPostProcessor(Class<? extends IPostProcessor> postProcessor, Class<? extends AbstractModelTaskRawResult> handledResultTypes)
 ```
 ## Post-Initialisation Phase

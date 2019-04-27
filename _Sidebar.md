@@ -5,7 +5,7 @@
 * [Deploying Sherlock to a Server](https://github.com/DCS-Sherlock/Sherlock/wiki/Deploying-Sherlock-to-a-Server)
   * [Databases](https://github.com/DCS-Sherlock/Sherlock/wiki/Deployment:-Databases)
   * [Rebranding](https://github.com/DCS-Sherlock/Sherlock/wiki/Deployment:-Rebranding)
-* [User guide](https://github.com/DCS-Sherlock/Sherlock/wiki/User-Guide)
+* [User Guide](https://github.com/DCS-Sherlock/Sherlock/wiki/User-Guide)
 * [Sherlock add-on modules](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Add‐on-Modules)
   * [Module structure](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure)
     * [Pre-processing](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Structure-Pre-Processing)

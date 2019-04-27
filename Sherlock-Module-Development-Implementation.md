@@ -5,7 +5,7 @@ The core of any Sherlock module is the main class. This is a class annotated wit
 
 The exact content of each of the phases is covered the their corresponding sections. For a detailed description of the individual components see [part 3](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Components).
 
-```
+```java
 @SherlockModule
 public class YourModule {
 
@@ -28,7 +28,7 @@ public class YourModule {
 
 ## Pre-Initialisation Phase
 The pre-initialisation phase is the first phase of preparing the modules. It should be used to register the components that the initialisation phase depends on. The three calls to SherlockRegistry which should be executed in the pre-initialisation phase are:
-```
+```java
 SherlockRegistry.registerLanguage(String name, Class<? extends Lexer> lexer)
 SherlockRegistry.registerDetectionType(DetectionType detectionType)
 SherlockRegistry.registerAdvancedPreProcessorGroup(Class<? extends IAdvancedPreProcessorGroup> preProcessorGroup)

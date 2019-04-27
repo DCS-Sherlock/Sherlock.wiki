@@ -37,3 +37,8 @@ SherlockRegistry.registerAdvancedPreProcessorGroup(Class<? extends IAdvancedPreP
 ## Initialisation Phase
 
 ## Post-Initialisation Phase
+
+
+***
+
+This guide continues in [part 3](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Components).

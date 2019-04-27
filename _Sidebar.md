@@ -9,6 +9,7 @@
 * [Add-on Modules](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Add‐on-Modules)
   * [Development Pt1](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Environment)
   * [Development Pt2](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Implementation)
+  * [Development Pt3](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Components)
 * [Future Work](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Future-Work)
 * [Common Issues](https://github.com/DCS-Sherlock/Sherlock/wiki/Solutions-to-Common-Sherlock-Issues)
 * [Common Questions](https://github.com/DCS-Sherlock/Sherlock/wiki/Common-Questions)

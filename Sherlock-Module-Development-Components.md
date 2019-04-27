@@ -13,4 +13,14 @@ Each language can have an unlimited number of associated lexers, calling `Sherlo
 
 ## Detection
 
+### Basic Structure:
+As the detectors employ threads the "main" function should be written inside the `YourDetectorWorker` execute method. This class should extend `PairWiseDetectorWorker<YourRawResult>`, and exist as a subclass to the detector class which should also extend `PairwiseDetector<YourDetectorWorker>`.
+The detectors constructor should reference the super constructor with a display name, description, the Worker object reference, and the list of the preprocesssor objects you want to use. The folder containing the default preprocessors can be found in `src/main/java.uk.ac.warwick.dcs.sherlock/module/model.base/preprocessing`. The worker object is referenced in the form `YourDetectorWorker.class`, and the preProcessing Strategies are referred to by a set of arguments each of the form `PreProcessingStrategy.of("reference string", PreProcessorName.class)`.
+
+### Getting Input:
+Currently the input comes as a Java List of IndexedStrings, being in the form of each line as a single string with an attached line number. This list can be acquired from the `file1` or `file2.getPreProcessedLines` function (`file1` and `file2` are stored in the detector worker and are defined in the extended worker class). This function takes a single argument, a string defining the type of preprocessor to be used. The used string is user defined during initialisation as explained in "Basic Structure" Above.
+
+### Returning Output:
+The output should be returned by setting `this.result` where appropriate in the execute method. The type of the output can be any Type that extends `AbstractModelTaskResult`, this allows the passing of custom output data if desired, and data can be added to it using the put method. By default the output object will be a set of pairs, the object informs the files and each pair will contain the start and end lines of the two matched sections of code.
+
 ## Post-processing

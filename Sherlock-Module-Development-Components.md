@@ -13,9 +13,11 @@ Each language can have an unlimited number of associated lexers, calling `Sherlo
 
 ## Detection
 
+Detectors are the core algorithmic implementation of plagarism detection, they group suspected plagarised lines from source files. To register a detector use `SherlockRegistry.registerDetector(Class<? extends IDetector> detector)`. The registered detector will become available in the UI to add to templates, see the [User guide](https://github.com/DCS-Sherlock/Sherlock/wiki/User-Guide#job-templates) for more information on using detectors. 
+
 ### Basic Structure:
 As the detectors employ threads the "main" function should be written inside the `YourDetectorWorker` execute method. This class should extend `PairWiseDetectorWorker<YourRawResult>`, and exist as a subclass to the detector class which should also extend `PairwiseDetector<YourDetectorWorker>`.
-The detectors constructor should reference the super constructor with a display name, description, the Worker object reference, and the list of the preprocesssor objects you want to use. The folder containing the default preprocessors can be found in `uk.ac.warwick.dcs.sherlock.module.model.base.preprocessing`. The worker object is referenced in the form `YourDetectorWorker.class`, and the preProcessing Strategies are referred to by a set of arguments each of the form `PreProcessingStrategy.of("reference string", PreProcessorName.class)`.
+The detectors constructor should reference the super constructor with a display name, description, the Worker object reference, and the list of the preprocesssor objects you want to use. The folder containing the default preprocessors can be found in `uk.ac.warwick.dcs.sherlock.module.model.base.preprocessing`. The worker object is referenced in the form `YourDetectorWorker.class`, and the preProcessing Strategies are referred to by a set of arguments each of the form `PreProcessingStrategy.of("reference string", PreProcessorName.class)`. The chosen preprocessor objects determine the languages that each detector supports.
 
 More advanced detectors can be written by extending the `Detector<YourDetectorWorker>` and `DetectorWorker<YourRawResult>` classes. This gives more freedom to control the exact scope and functionaily of each worker. Use the implementation of `PairwiseDetector` and `PairWiseDetectorWorker` as examples of how to extend these classes.
 

@@ -10,7 +10,7 @@ Text displayed to the user on the website is stored in the `messages.properties`
 # Help Centre
 All questions and answers displayed to the user on the Help Centre are stored in the `help.properties` file. For each question there needs to be two values in the file:
 * The first property can have any name, as long as it does not end with `_answer`. This value will store the question.
-* The second property must have the name of the previous property appended with `answer`. This value will store the answer to the question.
+* The second property must have the name of the previous property appended with `_answer`. This value will store the answer to the question.
 
 For example:
 ![](https://i.imgur.com/2tGuJMB.png)

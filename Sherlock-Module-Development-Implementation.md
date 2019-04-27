@@ -35,10 +35,15 @@ SherlockRegistry.registerAdvancedPreProcessorGroup(Class<? extends IAdvancedPreP
 ```
 
 ## Initialisation Phase
-
+The initialisation phase registers the remaining components to the Sherlock engine. The four calls to SherlockRegistry which should be executed in the initialisation phase are:
+```java
+SherlockRegistry.registerAdvancedPreProcessorImplementation(String groupClassPath, Class<? extends IAdvancedPreProcessor> preProcessor)
+SherlockRegistry.registerDetector(Class<? extends IDetector> detector)
+SherlockRegistry.registerGeneralPreProcessor(Class<? extends IGeneralPreProcessor> preProcessor)
+SherlockRegistry.registerPostProcessor(Class<? extends IPostProcessor> postProcessor, Class<? extends AbstractModelTaskRawResult> handledResultTypes)
+```
 ## Post-Initialisation Phase
-
-
+The post-initialisation phase has no specific registration function. It is available for any final operations during the setup process if it is required
 ***
 
 This guide continues in [part 3](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Components).

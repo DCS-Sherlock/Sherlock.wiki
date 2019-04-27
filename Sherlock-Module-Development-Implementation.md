@@ -1,0 +1,25 @@
+This is a continuation of part 1, and assumes you have a function build and test environemnt.
+
+## Main class
+The core of any Sherlock module is the main class. This is a class annotated with the `@SherlockModule` annotation, which allows Sherlock to identify and load it. A skeleton of a main class is shown below.
+
+```
+@SherlockModule
+public class YourModule {
+
+	@EventHandler
+	public void preInitialisation(EventPreInitialisation event) {
+
+	}
+
+	@EventHandler
+	public void initialisation(EventInitialisation event) {
+	
+	}
+
+	@EventHandler
+	public void postInitialisation(EventPostInitialisation event) {
+	
+	}
+}
+```

@@ -1,7 +1,9 @@
 This is a continuation of [part 1](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Environment), and assumes you have a function build and test environment.
 
 ## Main class
-The core of any Sherlock module is the main class. This is a class annotated with the `@SherlockModule` annotation, which allows Sherlock to identify and load it. A skeleton of a main class is shown below. The three methods with the `EventHandler` annotation will be called during the pre-initialisation, initialisation and post-initialisation phases of the startup procedure. They should be used to register any implementations of API components using calls to `SherlockRegistry.register...`. The exact content of each of the phases is covered the their corresponding sections.
+The core of any Sherlock module is the main class. This is a class annotated with the `@SherlockModule` annotation, which allows Sherlock to identify and load it. A skeleton of a main class is shown below. The three methods with the `EventHandler` annotation will be called during the pre-initialisation, initialisation and post-initialisation phases of the startup procedure. They should be used to register any implementations of API components using calls to `SherlockRegistry.register...`. It is critical that calls to `SherlockRegistry` are executed in the correct phase, to avoid errors during the startup process and to ensure compatibility with other modules
+
+The exact content of each of the phases is covered the their corresponding sections. For a detailed description of the individual components see [part 3](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Components).
 
 ```
 @SherlockModule
@@ -25,6 +27,12 @@ public class YourModule {
 ```
 
 ## Pre-Initialisation Phase
+The pre-initialisation phase is the first phase of preparing the modules. It should be used to register the components that the initialisation phase depends on. The three calls to SherlockRegistry which should be executed in the pre-initialisation phase are:
+```
+SherlockRegistry.registerLanguage(String name, Class<? extends Lexer> lexer)
+SherlockRegistry.registerDetectionType(DetectionType detectionType)
+SherlockRegistry.registerAdvancedPreProcessorGroup(Class<? extends IAdvancedPreProcessorGroup> preProcessorGroup)
+```
 
 ## Initialisation Phase
 

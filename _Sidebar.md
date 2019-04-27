@@ -3,7 +3,7 @@
 * [Building & Testing Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Building-&-Testing-Sherlock)
 * [Running Sherlock Locally](https://github.com/DCS-Sherlock/Sherlock/wiki/Running-Sherlock-Locally)
 * [Deploying Sherlock to a Server](https://github.com/DCS-Sherlock/Sherlock/wiki/Deploying-Sherlock-to-a-Server)
-  * [Databases](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Databases)
+  * [Databases](https://github.com/DCS-Sherlock/Sherlock/wiki/Deployment:-Databases)
   * [Rebranding](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Rebranding)
   * [Updating the help centre](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Help-Centre)
   * [Updating the terms/privacy policy](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Server-Updating-Terms-&-Privicy-Policy)

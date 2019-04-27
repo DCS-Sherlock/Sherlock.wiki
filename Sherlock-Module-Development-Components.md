@@ -6,13 +6,13 @@ Sherlock supports any language that an Antlr v4 lexer can be provided for. Infor
 Each language can have an unlimited number of associated lexers, calling `SherlockRegistry.registerLanguage(String name, Class<? extends Lexer> lexer)` for an existing language name will add the lexer class to the lexers for that language. Sherlock will automatically choose the most appropriate lexer from those available. Language names are not case sensitive, so "Java" and "java" are the same language. Sherlock will determine which languages each detector supports automatically based on its preprocessing and lexer requirements. For more information see the preprocessing section
 
 ## Preprocessing
+Preprocessors format the raw source files so that they can be used by a detector. Functions performed may include removing blank lines, whitespace, comments. More complex advanced preprocessors can parse the source files, which could be used for many different functions, including extracting variable, method and field names.
 
 ### General
 
 ### Advanced
 
 ## Detection
-
 Detectors are the core algorithmic implementation of plagarism detection, they group suspected plagarised lines from source files. To register a detector use `SherlockRegistry.registerDetector(Class<? extends IDetector> detector)`. The registered detector will become available in the UI to add to templates, see the [User guide](https://github.com/DCS-Sherlock/Sherlock/wiki/User-Guide#job-templates) for more information on using detectors. 
 
 ### Basic Structure:

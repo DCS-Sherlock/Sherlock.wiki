@@ -16,7 +16,7 @@ Therefore, the navigation bar will look similar to this:
 
 ![Nav: Local](https://i.imgur.com/niBLGwC.png)
 
-If Sherlock is running on a server, you need to ask the webmaster/administrator for both the the URL to the server and for them to create an account for you. Therefore, the navigation bar will look similar to this if you are given an admin account:
+If Sherlock is running on a server, you need to ask the webmaster/administrator for both the URL to the server and for them to create an account for you. Therefore, the navigation bar will look similar to this if you are given an admin account:
 
 ![Nav: Server](https://i.imgur.com/7ha3ekJ.png)
 
@@ -37,7 +37,7 @@ On the right side of the manage job template page is the list of the active dete
 
 Workspaces store all the submissions from a piece of coursework or other assignment that a user would like to check against plagiarism. Once all the submissions have been uploaded, the user is then able to run a job template which will run the set of detectors to find instances of plagiarism between the submissions uploaded.
 
-The image below shows that the manage workspace page currently looks like:
+The image below shows what the manage workspace page currently looks like:
 
 ![Manage Workspace](https://i.imgur.com/PeeuECW.png)
 

@@ -8,3 +8,5 @@ Windows:   C:/Users/{username}/AppData/Roaming/Sherlock/Modules/
 OSX/Linux: ~/.Sherlock/Modules/
 ```
 If a module has any extra dependecies, place them in the `{Sherlock_Data_Path}/Modules/libs` directory
+
+The `-Dmodules=%path%` JVM argument can be set to load modules from a custom location

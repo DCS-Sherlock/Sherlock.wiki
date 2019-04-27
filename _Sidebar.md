@@ -1,6 +1,6 @@
 ### [Sherlock Wiki](https://github.com/DCS-Sherlock/Sherlock/wiki)
 
-* [Building & Testing Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Building-&-Testing-Sherlock)
+* [Building & Testing Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Building-and-Testing-Sherlock)
 * [Running Sherlock Locally](https://github.com/DCS-Sherlock/Sherlock/wiki/Running-Sherlock-Locally)
 * [Deploying Sherlock to a Server](https://github.com/DCS-Sherlock/Sherlock/wiki/Deploying-Sherlock-to-a-Server)
   * [Databases](https://github.com/DCS-Sherlock/Sherlock/wiki/Deployment:-Databases)

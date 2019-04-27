@@ -7,7 +7,7 @@
   * [Rebranding](https://github.com/DCS-Sherlock/Sherlock/wiki/Deployment:-Rebranding)
 * [User Guide](https://github.com/DCS-Sherlock/Sherlock/wiki/User-Guide)
 * [Add-on Modules](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Add‐on-Modules)
-  * [Development Pt1](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development)
+  * [Development Pt1](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Environment)
   * [Development Pt2](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Implementation)
 * [Continuing development on Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development)
   * [API](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Development-API)

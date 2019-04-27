@@ -1,4 +1,4 @@
-This is a continuation of part 1, and assumes you have a function build and test environemnt.
+This is a continuation of [part 1](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Environment), and assumes you have a function build and test environemnt.
 
 ## Main class
 The core of any Sherlock module is the main class. This is a class annotated with the `@SherlockModule` annotation, which allows Sherlock to identify and load it. A skeleton of a main class is shown below.

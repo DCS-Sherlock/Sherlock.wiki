@@ -70,3 +70,8 @@ Module sources should be compiled against the dev JAR file. The `./gradlew(.bat)
 
 ## Running using gradle
 The build script defines a command `./gradlew(.bat) run` which builds the module and runs Sherlock. The `-Dmodules=${project.buildDir}/libs/` JVM argument sets Sherlock to load modules directly from the gradle build directory. It is recommended to use this command to test a module during development, as Sherlock cannot load loose classes.
+
+
+***
+
+This guide continues, covering the implementation of a module, in [part 2](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Implementation)

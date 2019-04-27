@@ -1,4 +1,4 @@
-This page assumes an understanding of how to build and run Sherlock. It requires both the executable and dev JAR files, which are typically named `Sherlock-x.x.x.jar` and `Sherlock-x.x.x-dev.jar` respectivly. Please visit the [Building & Testing Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Building-and-Testing-Sherlock) page for a guide to build these JAR files.
+This page assumes an understanding of how to build and run Sherlock. It requires both the executable and dev JAR files, which are typically named `Sherlock-x.x.x.jar` and `Sherlock-x.x.x-dev.jar` respectively. Please visit the [Building & Testing Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Building-and-Testing-Sherlock) page for a guide to build these JAR files.
 
 ## Development Environment
 The first step is setting up the development environment and an appropriate build script. A recommended `build.gradle` file can be found below or in the [Sherlock Extra](https://github.com/DCS-Sherlock/Sherlock-Extra/blob/master/build.gradle) repository.

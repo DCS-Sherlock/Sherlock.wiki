@@ -74,4 +74,4 @@ The build script defines a command `./gradlew(.bat) run` which builds the module
 
 ***
 
-This guide continues, covering the implementation of a module, in [part 2](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Implementation)
+This guide continues in [part 2](https://github.com/DCS-Sherlock/Sherlock/wiki/Sherlock-Module-Development-Implementation)

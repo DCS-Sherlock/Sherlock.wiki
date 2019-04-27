@@ -3,7 +3,7 @@ This page assumes an understanding of how to build and run Sherlock. It requires
 ## Development Environment
 The first step is setting up the development environment and an appropriate build script. A recommended `build.gradle` file can be found below or in the [Sherlock Extra](https://github.com/DCS-Sherlock/Sherlock-Extra/blob/master/build.gradle) repository.
 
-```
+```gradle
 apply plugin: "java"
 
 //================================================================

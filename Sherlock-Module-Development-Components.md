@@ -6,9 +6,10 @@ Sherlock supports any language that an Antlr v4 lexer can be provided for. Infor
 Each language can have an unlimited number of associated lexers, calling `SherlockRegistry.registerLanguage(String name, Class<? extends Lexer> lexer)` for an existing language name will add the lexer class to the lexers for that language. Sherlock will automatically choose the most appropriate lexer from those available. Language names are not case sensitive, so "Java" and "java" are the same language. Sherlock will determine which languages each detector supports automatically based on its preprocessing and lexer requirements. For more information see the preprocessing section
 
 ## Preprocessing
-Preprocessors format the raw source files so that they can be used by a detector. Functions performed may include removing blank lines, whitespace, comments. More complex advanced preprocessors can parse the source files, which could be used for many different functions, including extracting variable, method and field names.
+Preprocessors format the raw source files so that they can be used by a detector. General preprocessors perform tokenise the file, and can perform simple functions including removing blank lines, whitespace and comments. More complex advanced preprocessors can parse the source files, which could be used for many different functions, including extracting variable, method and field names.
 
 ### General
+General preprocessors are written using the `IGeneralPreProcessor` interface. They are registered to Sherlock using `SherlockRegistry.registerGeneralPreProcessor(Class<? extends IGeneralPreProcessor> preProcessor)`. Multiple general preprocessors can be chained together, and tokens will be passed along the chain. They define a required specification for lexer channels, and all lexers, and by extension languages, which conform to this specification are supported. See the Antlr documentation for details on lexer channels.
 
 ### Advanced
 

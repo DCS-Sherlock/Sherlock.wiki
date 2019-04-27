@@ -4,9 +4,9 @@ To build Sherlock use `gradlew(.bat) build`.
 The standard and development JARs, along with the WAR file for running Sherlock on a server, will be built into the `./build/out` directory.
 
 # Running/Testing
-The compiled jar is executable and can be run either by double clicking in most operating systems, or using the `java -jar Sherlock-x.x.x.jar` command.
+The compiled JAR is executable and can be run either by double clicking in most operating systems, or using the `java -jar Sherlock-x.x.x.jar` command.
 
-Alternatively, Sherlock can be run directly within the gradle environment using the command `gradlew(.bat) bootRun`, this has no prior requirements, does not require or produce jar/war files and can be run directly on a fresh clone of the repo. This command enables more detailed logging to console, which can also be achieved using the VM option: `-Dspring.output.ansi.enabled=ALWAYS -Dspring.profiles.active=dev`.
+Alternatively, Sherlock can be run directly within the gradle environment using the command `gradlew(.bat) bootRun`, this has no prior requirements, does not require or produce JAR/WAR files and can be run directly on a fresh clone of the repo. This command enables more detailed logging to console, which can also be achieved using the VM option: `-Dspring.output.ansi.enabled=ALWAYS -Dspring.profiles.active=dev`.
 
 SherlockClient should be used as the starting class in a development environment. The image below shows the VM options for running the SherlockClient class in IntelliJ.
 ![IntelliJ's Run/Debug Configurations Window](https://i.imgur.com/tYWgbrs.png)

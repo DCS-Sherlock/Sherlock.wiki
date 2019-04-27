@@ -29,7 +29,7 @@ The following image shows the page for managing a job template. It allows you to
 
 ![Manage Template](https://i.imgur.com/zL7JCWR.png)
 
-On the right side of the manage job template page is the list of the active detectors (remember to click update if you add or remove a detector). By clicking `manage parameters` you can then edit the parameters for a detector. The image below shows an example of the adjustable parameters for the Ngrams detector (please note the parameters have have changed): 
+On the right side of the manage job template page is the list of the active detectors (remember to click update if you add or remove a detector). By clicking `manage parameters` you can then edit the parameters for a detector. The image below shows an example of the adjustable parameters for the N-Grams detector (please note the parameters may have changed): 
 
 ![Detector Parameters](https://i.imgur.com/zf1ZRHR.png)
 

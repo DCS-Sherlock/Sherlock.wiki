@@ -15,6 +15,12 @@ After the default application has been removed, it is time to compile the WAR fi
 The WAR file is normally named like this: `Sherlock-x.x.x.war`. The easiest way to deploy the application is to rename the WAR file to `ROOT.war` and then using the `WAR file to deploy` box on the `Tomcat Web Application Manager` to upload and deploy the renamed WAR file.
 ![The Tomcat Web Application Manager](https://i.imgur.com/DlOcs01.jpg)
 
+Before deploying, please update the `application-server.properties` file. The image below shows the most important options that need to be updated.
+![The application-server.properties file](https://i.imgur.com/tTk1Qrs.png)
+* There is no public registration system, all accounts must be made by the admin user(s). When Sherlock is launched for the first time, the credentials in the `sherlock.setup` properties will be used to create the first admin user. Please ensure this is updated before deploying, and that you change the password on the website after the account has been updated. The `sherlock.setup` properties will never be used again.
+* The `sherlock.security.key` property is used by the security class for securing the `remember me` cookies, please ensure that this is changed before deploying.
+* The `sherlock.webmaster` properties update the information displayed on the homepage to unauthenticated users. 
+
 The process may take a few minutes, however once it has been completed your application should now be accessible from `http://{IP ADDRESS}:8080`.
 
 If you need to change the port from `8080` to `80` or another one, please [Google it](http://lmgtfy.com/?q=Changing+Port+8080+to+80+using+Tomcat) to find the most up-to-date instructions.

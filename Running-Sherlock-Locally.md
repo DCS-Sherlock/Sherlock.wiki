@@ -1,6 +1,6 @@
 This page assumes that you have built, or been given, the executable Sherlock JAR file which is typically in the format: `Sherlock-x.x.x.jar`. If you need to build the JAR file, please visit the [Building & Testing Sherlock](https://github.com/DCS-Sherlock/Sherlock/wiki/Building-&-Testing-Sherlock) page.
 
-The compiled jar is executable and can be run either by double clicking in most operating systems, or using the `java -jar Sherlock-x.x.x.jar` command.
+The compiled JAR is executable and can be run either by double clicking in most operating systems, or using the `java -jar Sherlock-x.x.x.jar` command.
 
 If you have any issues running Sherlock, please run it using the `java -jar Sherlock-x.x.x.jar` command and post the output from the terminal on the [GitHub Issues](https://github.com/DCS-Sherlock/Sherlock/issues) page.
 

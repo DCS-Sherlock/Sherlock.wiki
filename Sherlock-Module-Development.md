@@ -69,4 +69,4 @@ The `project.ext.sherlockVersion` string must be changed to match the version nu
 Module sources should be compiled against the dev JAR file. The `./gradlew(.bat) build` command will build the sources to the `build/libs` directory.
 
 ## Running using gradle
-The build script defines a command `./gradlew(.bat) run` which builds the module and runs Sherlock. The `-Dmodules=${project.buildDir}/libs/` JVM argument sets Sherlock to load modules directly from the gradle build directory.
+The build script defines a command `./gradlew(.bat) run` which builds the module and runs Sherlock. The `-Dmodules=${project.buildDir}/libs/` JVM argument sets Sherlock to load modules directly from the gradle build directory. It is recommended to use this command to test a module during development, as Sherlock cannot load loose classes.

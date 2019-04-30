@@ -1,4 +1,4 @@
-S# calability
+# Scalability
 
 During testing, Sherlock was deployed to an Azure Virtual Machine with 2vCPUs and 8GB of memory.This costs approximately $84.68 a month as of the time of writing.  Due to the high computational requirements of plagiarism detection it took over twenty minutes to run the Ngrams detector with only six files,  and it is very likely to take an extremely long time for workspaces with 60-100 submissions.Therefore, deploying Sherlock to a virtual machine with a higher CPU count would significantly decrease the run-time.  However, having a compute orientated machine constantly deployed would be an inefficient use of resources and money.  An optimal solution would be to have a low power server running the webserver which then offloads the computation to either a cluster, or other high performance server already owned by the University, or to deploy a compute node for each task to a cloud service provider of choice.
 
